@@ -22,7 +22,9 @@ Arbejdsopgaver:
 
 # Session 2
 Dato: 04.03.22 - Uge 9
+
 Tilstedeværende: Alle - Valon over Discord pga. transport problemer (defekt mobil)
+
 Vejledermøde: Aflyst
 
 Arbejdsopgaver:
@@ -31,7 +33,9 @@ Arbejdsopgaver:
 
 # Session 3
 Dato: 11.03.22 - Uge 10
+
 Tilstedeværende: Alle - Fugl over Discord pga. Corona
+
 Vejledermøde: Afholdt
 
 Arbejdsopgaver:
@@ -44,7 +48,9 @@ Arbejdsopgaver:
 
 # Session 4
 Dato: 25.03.22 - Uge 11
+
 Tilstedeværende:  
+
 Vejledermøde:  
 
 Arbejdsopgaver: 
@@ -54,7 +60,9 @@ Arbejdsopgaver:
 
 # Session 5
 Dato: 01.04.22 - Uge 12
+
 Tilstedeværende: Alle
+
 Vejledermøde: Annulleret
 
 Arbejdsopgaver: 
@@ -64,7 +72,9 @@ Arbejdsopgaver:
 
 # Session 6
 Dato: 08.04.22 - Uge 13
+
 Tilstedeværende: Alle
+
 Vejledermøde: Afholdt
 
 Arbejdsopgaver:
@@ -74,7 +84,9 @@ Arbejdsopgaver:
 
 # Session 7
 Dato: 22.04.22 - Uge 15
+
 Tilstedeværende: Alle
+
 Vejledermøde: Afholdt
 
 Arbejdsopgaver:  
