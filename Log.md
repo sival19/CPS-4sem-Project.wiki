@@ -51,17 +51,27 @@ Arbejdsopgaver:
 
 # Session 5
 Dato: 01.04.22 - Uge 12
-Tilstedeværende:  
-Vejledermøde:  
+Tilstedeværende: Alle
+Vejledermøde: Annulleret
 
 Arbejdsopgaver: 
-
-
+- Foretog nogle små ændringer af modellen for systemet.
+- Arbejdede primært med afleveringen til komponent baseret.
 
 
 # Session 6
-Dato: 18.03.22 - Uge 13
-Tilstedeværende:  
-Vejledermøde:  
+Dato: 08.04.22 - Uge 13
+Tilstedeværende: Alle
+Vejledermøde: Afholdt
+
+Arbejdsopgaver:
+- Arbejdede med det udleverede kode fra Thomas.
+- Lab rundtur.
+
+
+# Session 7
+Dato: 22.04.22 - Uge 15
+Tilstedeværende: Alle
+Vejledermøde: Afholdt
 
 Arbejdsopgaver:  
