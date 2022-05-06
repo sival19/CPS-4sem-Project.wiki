@@ -82,11 +82,16 @@ Arbejdsopgaver:
 - Lab rundtur.
 
 
+
 # Session 7
-Dato: 22.04.22 - Uge 15
+Dato: 06.05.22 - Uge 18
 
 Tilstedeværende: Alle
 
 Vejledermøde: Afholdt
 
-Arbejdsopgaver:  
+Arbejdsopgaver:
+- AGV: Funktionerne virker. AGV kan nu gå til warehouse & assembly station. Hente ting fra warehouse og give dem til assembly station.
+- Assembly: Kan nu sende beskeder fra C# til Java.
+- GUI: Der er blevet forsøgt, at tilføje JavaFX til projektet.
+        
