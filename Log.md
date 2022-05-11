@@ -97,7 +97,7 @@ Arbejdsopgaver:
 - Rapport: Tilføjede beskrivelse af Hazelcast, samt hvordan gruppen benytter det.
 
 
-#Session 8
+# Session 8
 Dato: 11.05.22
 Tilstedeværende: Simon, Fugl, Jeppe, Nicolaj & Maria (online)  
 
