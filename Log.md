@@ -95,4 +95,17 @@ Arbejdsopgaver:
 - Assembly: Kan nu sende beskeder fra C# til Java.
 - GUI: Der er blevet forsøgt, at tilføje JavaFX til projektet.
 - Rapport: Tilføjede beskrivelse af Hazelcast, samt hvordan gruppen benytter det.
+
+
+#Session 8
+Dato: 11.05.22
+Tilstedeværende: Simon, Fugl, Jeppe, Nicolaj & Maria (online)  
+
+Vejledermøde: Ikke afholdt.
+
+Arbejdsopgaver:
+- Maria arbejder på GUI
+- Jeppe arbejder på AGV
+- Simon arbejder på Git (merges, etc.)
+- Nicolaj arbejder på kode, samt projekt rapport
         
