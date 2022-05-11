@@ -108,4 +108,5 @@ Arbejdsopgaver:
 - Jeppe arbejder på AGV
 - Simon arbejder på Git (merges, etc.)
 - Nicolaj arbejder på kode, samt projekt rapport
+- Fugl arbejder på Warehouse (C#). PickItem(), InsertItem(), GetInventory()
         
