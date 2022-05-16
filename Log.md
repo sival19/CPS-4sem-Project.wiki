@@ -109,4 +109,24 @@ Arbejdsopgaver:
 - Simon arbejder på Git (merges, etc.)
 - Nicolaj arbejder på kode, samt projekt rapport
 - Fugl arbejder på Warehouse (C#). PickItem(), InsertItem(), GetInventory()
+
+
+
+# Session 9
+Dato: 16.05.22
+Tilstedeværende: Alle
+Vejledermøde: Ikke afholdt
+
+Arbejdsopgaver:
+- Færdiggøre Warehouse
+- Arbejde med orchestrator
+- Arbejde med rapporten
+
+
+# Session 10
+Dato: 20.05.22
+Tilstedeværende: Alle
+Vejledermøde: Afholdt
+
+Arbejdsopgaver: 
         
